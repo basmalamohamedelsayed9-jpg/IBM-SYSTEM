@@ -1,0 +1,121 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+body{
+ font-family: "Poppins", sans-serif;
+ background:
+linear-gradient(135deg, #344670,#3b4d6b,#7f96c7);
+color:whitesmoke;
+} */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    max-width: 100svw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0F172A, #1E293B);
+    color: #F8FAFC;
+}
+
+.container {
+    width: 420px;
+    background: rgba(30, 41, 59, .75);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .35);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #8B5CF6;
+}
+
+/* .subtitle {
+    text-align: center;
+    color: #94A3B8;
+    margin-bottom: 30px;
+    font-size: 15px;
+} */
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    outline: none;
+    background: #0F172A;
+    color: white;
+    font-size: 16px;
+    transition: .3s;
+}
+
+input:focus {
+    border-color: #8B5CF6;
+    box-shadow: 0 0 15px rgba(139, 92, 246, .4);
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #8B5CF6, #22D3EE);
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(34, 211, 238, .3);
+}
+
+.result {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(15, 23, 42, .6);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.result h2 {
+    color: #22D3EE;
+    margin-bottom: 10px;
+}
+
+#bmiValue {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+    width: 100%;
+}
+
+#bmiStatus {
+    font-size: 22px;
+    font-weight: 600;
+}
